@@ -1,0 +1,47 @@
+AAPSystem Structure
+
+assets
+  img.png
+config
+    db.php  
+
+css
+    bootstrap-icons-1.11.0
+      bootstrap-icons.css">
+    bootstrap.min.css
+    style.css
+
+includes
+    sidebar.php     
+    topbar.php
+
+js
+  bootstrap.bundle.min.js
+  jquery-4.0.0.min.js
+
+print
+  img
+    AICS-Official-Logo.png
+    Bagong_Pilipinas_logo.png
+    DSWD-Logo.png
+  print_beneficiary.php
+  print_certificate_of_eligibility.php
+  print_general_intake.php
+
+add_beneficiary.php
+archive_beneficiary.phps
+archived_beneficiaries.php
+auth.php
+beneficiary_table.php
+beneficiary.php
+check_beneficiary.php
+dashboard.php
+edit_beneficiary.php
+login.php
+logout.php
+print_beneficiaries.php
+process_archive_beneficiary.php
+restore_beneficiary.php
+save_beneficiary.php
+view_beneficiary_info.php
+update_beneficiary.php
